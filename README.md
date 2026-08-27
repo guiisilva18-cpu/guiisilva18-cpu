@@ -7,7 +7,8 @@
 </h3>
 
 <p align="center">
-  <a href="mailto:guiisilva18@gmail.com"><img src="https://img.shields.io/badge/Email-guiisilva18%40gmail.com-2E86DE?style=flat-square&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/guilherme-freitas-37a562325"><img src="https://img.shields.io/badge/LinkedIn-guilherme--freitas-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:gguilhermefreitas@outlook.com"><img src="https://img.shields.io/badge/Email-gguilhermefreitas%40outlook.com-2E86DE?style=flat-square&logo=microsoftoutlook&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=guiisilva18-cpu&style=flat-square&color=2E86DE&label=Visitas+ao+perfil" alt="Profile views" />
 </p>
 
@@ -19,6 +20,9 @@
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=py,js,flask,mysql,aws,docker,linux,git,vscode&theme=dark" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" />
 </p>
 
 ---
@@ -38,7 +42,7 @@ Trabalho hoje com dados reais de operação logística: cargas diárias automati
 | 📊 [**logistics-etl-dashboard**](https://github.com/guiisilva18-cpu/logistics-etl-dashboard) | ETL + banco de dados + aplicação, de ponta a ponta |
 | 🛒 [**ecommerce-airflow-elt**](https://github.com/guiisilva18-cpu/ecommerce-airflow-elt) | Orquestração de ELT de e-commerce com Apache Airflow |
 
-**O que eu uso no dia a dia:** Python (pandas, Flask, requests) · SQL (MySQL/TiDB) · AWS (S3, Lambda, EventBridge) · Apache Airflow · Docker/LocalStack · Linux · automação com GitHub Actions
+**O que eu uso no dia a dia:** Python (pandas, Flask, requests) · SQL (MySQL/TiDB) · AWS (S3, Lambda, EventBridge) · Databricks · Apache Airflow · Docker/LocalStack · Linux · automação com GitHub Actions
 
 ---
 
@@ -57,7 +61,7 @@ I currently work with real logistics operations data: automated daily loads (Git
 | 📊 [**logistics-etl-dashboard**](https://github.com/guiisilva18-cpu/logistics-etl-dashboard) | End-to-end ETL + database + application |
 | 🛒 [**ecommerce-airflow-elt**](https://github.com/guiisilva18-cpu/ecommerce-airflow-elt) | E-commerce ELT orchestration with Apache Airflow |
 
-**Day-to-day stack:** Python (pandas, Flask, requests) · SQL (MySQL/TiDB) · AWS (S3, Lambda, EventBridge) · Apache Airflow · Docker/LocalStack · Linux · GitHub Actions automation
+**Day-to-day stack:** Python (pandas, Flask, requests) · SQL (MySQL/TiDB) · AWS (S3, Lambda, EventBridge) · Databricks · Apache Airflow · Docker/LocalStack · Linux · GitHub Actions automation
 
 ---
 
