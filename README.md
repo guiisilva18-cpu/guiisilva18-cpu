@@ -39,6 +39,7 @@ Trabalho hoje com dados reais de operação logística: cargas diárias automati
 |---|---|
 | 🗼 [**ops-control-tower**](https://github.com/guiisilva18-cpu/ops-control-tower) | Painel de indicadores logísticos com pipeline ETL diário — dados 100% sintéticos, inspirado num sistema real de operações |
 | 🏔️ [**medallion-shipments-lakehouse**](https://github.com/guiisilva18-cpu/medallion-shipments-lakehouse) | Pipeline ETL bronze/silver/gold sobre LocalStack (S3/Lambda/EventBridge via boto3 de verdade) — portátil pra AWS real trocando uma variável de ambiente |
+| 🚚 [**collection-route-optimizer**](https://github.com/guiisilva18-cpu/collection-route-optimizer) | Roteirização de coleta (VRP multi-veículo via Google OR-Tools) com mapa interativo |
 | 📊 [**logistics-etl-dashboard**](https://github.com/guiisilva18-cpu/logistics-etl-dashboard) | ETL + banco de dados + aplicação, de ponta a ponta |
 | 🛒 [**ecommerce-airflow-elt**](https://github.com/guiisilva18-cpu/ecommerce-airflow-elt) | Orquestração de ELT de e-commerce com Apache Airflow |
 
@@ -58,6 +59,7 @@ I currently work with real logistics operations data: automated daily loads (Git
 |---|---|
 | 🗼 [**ops-control-tower**](https://github.com/guiisilva18-cpu/ops-control-tower) | Logistics KPI dashboard with a daily ETL pipeline — 100% synthetic data, inspired by a real operations system |
 | 🏔️ [**medallion-shipments-lakehouse**](https://github.com/guiisilva18-cpu/medallion-shipments-lakehouse) | Bronze/silver/gold ETL pipeline on LocalStack (S3/Lambda/EventBridge via genuine boto3) — portable to real AWS by swapping one env var |
+| 🚚 [**collection-route-optimizer**](https://github.com/guiisilva18-cpu/collection-route-optimizer) | Collection route optimization (multi-vehicle VRP via Google OR-Tools) with an interactive map |
 | 📊 [**logistics-etl-dashboard**](https://github.com/guiisilva18-cpu/logistics-etl-dashboard) | End-to-end ETL + database + application |
 | 🛒 [**ecommerce-airflow-elt**](https://github.com/guiisilva18-cpu/ecommerce-airflow-elt) | E-commerce ELT orchestration with Apache Airflow |
 
